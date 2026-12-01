@@ -27,6 +27,9 @@ function App() {
 
                     <menu>
                         <TabButton>Components</TabButton>
+                        <TabButton>JSX</TabButton>
+                        <TabButton>Props</TabButton>
+                        <TabButton>State</TabButton>
                     </menu>
                 </section>
             </main>
