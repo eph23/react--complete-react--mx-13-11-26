@@ -2,6 +2,7 @@ import { CORE_CONCEPTS } from "./data";
 
 import Header from "./Components/Header/Header";
 import CoreConcept from "./Components/CoreConcept";
+import TabButton from "./Components/TabButton";
 
 function App() {
     return (
@@ -20,6 +21,13 @@ function App() {
                         <CoreConcept {...CORE_CONCEPTS[2]} />
                         <CoreConcept {...CORE_CONCEPTS[3]} />
                     </ul>
+                </section>
+                <section id="examples">
+                    <h2>Examples</h2>
+
+                    <menu>
+                        <TabButton>Components</TabButton>
+                    </menu>
                 </section>
             </main>
         </div>
