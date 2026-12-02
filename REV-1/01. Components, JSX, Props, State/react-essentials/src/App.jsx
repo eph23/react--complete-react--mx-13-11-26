@@ -3,10 +3,14 @@ import { CORE_CONCEPTS } from "./data";
 import Header from "./Components/Header/Header";
 import CoreConcept from "./Components/CoreConcept";
 import TabButton from "./Components/TabButton";
+import { useState } from "react";
 
 function App() {
+    const [selectedTopic, setSelectedTopic] = useState(`Please select a topic`);
+
     function handleSelect(selectedButton) {
-        console.log(selectedButton);
+        setSelectedTopic(selectedButton);
+        console.log(selectedTopic);
     }
 
     return (
@@ -43,7 +47,7 @@ function App() {
                             State
                         </TabButton>
                     </menu>
-                    {}
+                    {selectedTopic}
                 </section>
             </main>
         </div>
