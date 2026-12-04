@@ -30,7 +30,7 @@ export default function Examples() {
         <Section title="Examples" id="examples">
             <h2></h2>
             <Tabs
-                ButtonsContainer="menu"
+                //  ButtonsContainer="menu"
                 buttons={
                     <>
                         <TabButton
