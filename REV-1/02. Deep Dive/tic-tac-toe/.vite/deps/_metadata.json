@@ -1,0 +1,13 @@
+{
+  "hash": "dbb56d3a",
+  "browserHash": "32d95ca5",
+  "optimized": {
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "b4862400",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}
