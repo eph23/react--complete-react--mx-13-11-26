@@ -1,17 +1,27 @@
 import { useState } from "react";
 
-export default function Player({ playerName, playerSymbol }) {
+export default function Player({ initialName, playerSymbol }) {
     const [isEditing, setIsEditing] = useState(false);
+    const [playerName, setPlayerName] = useState(initialName);
 
     function handleEditClick() {
         setIsEditing((editing) => !editing);
+    }
+
+    function handleChange(event) {
+        setPlayerName(event.target.value);
     }
 
     return (
         <li>
             <span className="player">
                 {isEditing ? (
-                    <input type="text" required value={playerName} />
+                    <input
+                        type="text"
+                        required
+                        value={playerName}
+                        onChange={handleChange}
+                    />
                 ) : (
                     <span className="player-name">{playerName}</span>
                 )}
