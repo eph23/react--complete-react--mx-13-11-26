@@ -1,25 +1,22 @@
-
 const initialGameBoard = [
     [null, null, null],
     [null, null, null],
     [null, null, null],
 ];
 
-export default function GameBoard({onSelectSquare, activePlayerSymbol}) {
-/*     const [gameBoard, setGameBoard] = useState(initialGameBoard);
+export default function GameBoard({
+    onSelectSquare,
+    activePlayerSymbol,
+    turns,
+}) {
+    let gameBoard = initialGameBoard;
 
-    function handleSelectSquare(rowIndex, colIndex) {
-        setGameBoard((prevGameBoard) => {
-            const updatedBoard = [
-                ...prevGameBoard.map((innerArray) => [...innerArray]),
-            ];
-            updatedBoard[rowIndex][colIndex] = activePlayerSymbol;
+    for (const turn of turns) {
+        const { square, player } = turn;
+        const { row, col } = square;
 
-            return updatedBoard;
-        });
-
-        onSelectSquare()
-    } */
+        gameBoard[row][col] = player;
+    }
 
     return (
         <ol id="game-board">
@@ -30,7 +27,7 @@ export default function GameBoard({onSelectSquare, activePlayerSymbol}) {
                             <li key={colIndex}>
                                 <button
                                     onClick={() =>
-                                        handleSelectSquare(rowIndex, colIndex)
+                                        onSelectSquare(rowIndex, colIndex)
                                     }
                                 >
                                     {playerSymbol}
