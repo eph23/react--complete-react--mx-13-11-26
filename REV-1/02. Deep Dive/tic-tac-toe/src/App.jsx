@@ -1,14 +1,17 @@
 import { useState } from "react";
 import GameBoard from "./Components/GameBoard";
 import Player from "./Components/Player";
+import Log from "./Components/Log";
 
 function App() {
     const [activePlayer, setActivePlayer] = useState("X");
+    const [gameTurns, setGameTurns] = useState([]);
 
     function handleSelectSquare() {
         setActivePlayer((curActivePlayer) =>
             curActivePlayer === "X" ? "O" : "X",
         );
+        setGameTurns()
     }
 
     return (
@@ -30,6 +33,8 @@ function App() {
                     onSelectSquare={handleSelectSquare}
                     activePlayerSymbol={activePlayer}
                 />
+
+                <Log />
             </div>
         </main>
     );
