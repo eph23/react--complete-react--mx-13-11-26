@@ -49,9 +49,8 @@ function App() {
                     onSelectSquare={handleSelectSquare}
                     turns={gameTurns}
                 />
-
-                <Log />
             </div>
+            <Log turns={gameTurns} />
         </main>
     );
 }
