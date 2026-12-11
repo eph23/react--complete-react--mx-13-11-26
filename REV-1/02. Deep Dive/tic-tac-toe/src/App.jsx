@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { WINNING_COMBINATIONS } from "./winning-combinations.js";
+
 import GameBoard from "./Components/GameBoard";
 import Player from "./Components/Player";
 import Log from "./Components/Log";
