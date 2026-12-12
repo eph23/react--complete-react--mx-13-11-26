@@ -24,10 +24,14 @@ function deriveActivePlayer(gameTurns) {
 
 function App() {
     const [gameTurns, setGameTurns] = useState([]);
+    const [players, setPlayers] = useState({
+        X: "Player 1",
+        O: "Player 1",
+    });
 
     const activePlayer = deriveActivePlayer(gameTurns);
 
-    let gameBoard = [...initialGameBoard.map(array=> [...array])];
+    let gameBoard = [...initialGameBoard.map((array) => [...array])];
 
     for (const turn of gameTurns) {
         const { square, player } = turn;
@@ -75,6 +79,15 @@ function App() {
 
     function handleRestart() {
         setGameTurns([]);
+    }
+
+    function handlePlayerNameChange(symbol, newName) {
+        setPlayers((previousPlayers) => {
+            return {
+                ...previousPlayers,
+                [symbol]: newName,
+            };
+        });
     }
 
     return (
